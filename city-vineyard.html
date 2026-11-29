@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>City Vineyard Night</title>
+<meta name="description" content="An Evening with Peter Kleinhans at City Vineyard, Tribeca. Sunday, January 17, 2027. $10 includes live music, a glass of wine and an appetizer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: one dark, oxblood world by choice. Oversized soft serif for the price and headlines, a quiet grotesque for everything else.
+   Layout idea: hero stacks headline, a monumental $10 and the three inclusions in one phone screen; on desktop an arch-shaped photograph answers the type. */
+:root{
+  --oxblood:#2A0910;
+  --burgundy:#4B1220;
+  --wine:#7A1D32;
+  --ivory:#F6EEE1;
+  --ivory-soft:#CDBFAD;
+  --champagne:#D8BC84;
+  --display:'Fraunces','Iowan Old Style','Palatino Linotype',Georgia,serif;
+  --sans:'Instrument Sans','Helvetica Neue',Arial,sans-serif;
+  --gutter:clamp(20px,5vw,64px);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--oxblood);color:var(--ivory);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--champagne)}
+.display{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 40,"WONK" 1}
+:focus-visible{outline:2px solid var(--champagne);outline-offset:3px}
+
+/* Button */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 28px;background:var(--champagne);color:var(--oxblood);font-weight:700;font-size:15px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:background .25s,transform .25s}
+.btn svg{width:18px;height:18px;transition:transform .25s}
+.btn:hover{background:var(--ivory)}
+.btn:hover svg{transform:translateX(4px)}
+.btn:active{transform:translateY(1px)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-1}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:60% 40%;opacity:.34;filter:saturate(.75)}
+.hero-bg::after{content:"";position:absolute;inset:0;background:var(--oxblood);opacity:.5}
+.hero-inner{max-width:1240px;margin:0 auto;padding:18px var(--gutter) 44px;display:grid;gap:28px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:11px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--ivory-soft)}
+.topline b{color:var(--champagne);font-weight:600}
+.hero h1{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-weight:400;font-size:clamp(34px,9.4vw,40px);line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+.hero h1 span{display:block}
+.hero h1 .l2{font-style:italic;color:var(--champagne);font-weight:300}
+.offer{display:flex;align-items:flex-end;gap:14px;margin-top:2px}
+.offer .eyebrow{writing-mode:vertical-rl;transform:rotate(180deg);padding-bottom:18px;white-space:nowrap}
+.price{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;font-weight:800;font-size:clamp(150px,46vw,210px);line-height:.78;letter-spacing:-.05em;color:var(--ivory);display:flex;align-items:flex-start}
+.price .cur{font-size:.36em;line-height:1;margin:.12em .06em 0 0;color:var(--champagne);font-weight:500;letter-spacing:0}
+.incl{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(216,188,132,.45);border-bottom:1px solid rgba(216,188,132,.45)}
+.incl li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:16px 6px 14px}
+.incl li+li{border-left:1px solid rgba(216,188,132,.3)}
+.medal{width:50px;height:50px;border-radius:50%;border:1px solid var(--champagne);display:grid;place-items:center}
+.medal svg{width:26px;height:26px;stroke:var(--champagne);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.incl strong{font-weight:600;font-size:13.5px;line-height:1.3;letter-spacing:.01em;text-wrap:balance}
+.incl small{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--champagne);display:flex;align-items:center;gap:6px}
+.incl small svg{width:10px;height:10px;stroke:var(--champagne);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cta-row{display:grid;gap:12px}
+.cta-row .btn{width:100%}
+.cta-note{font-size:13px;color:var(--ivory-soft);text-align:center;letter-spacing:.02em}
+.hero-art{display:none}
+
+/* Load sequence */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes grow{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.topline,.hero h1 .l1,.hero h1 .l2,.offer,.incl,.cta-row,.hero-art{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 .l1{animation-delay:.05s}
+.hero h1 .l2{animation-delay:.2s}
+.offer{animation:grow .9s cubic-bezier(.2,.7,.2,1) .3s both}
+.incl{animation-delay:.5s}
+.cta-row{animation-delay:.65s}
+.hero-art{animation-delay:.3s}
+
+/* Date and place */
+.date{background:var(--ivory);color:var(--oxblood);position:relative;overflow:hidden}
+.date-inner{max-width:1240px;margin:0 auto;padding:72px var(--gutter);display:grid;gap:36px;align-items:center}
+.date .eyebrow{color:var(--wine)}
+.bignum{display:flex;align-items:center;gap:34px}
+.bignum .n{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1;font-weight:800;font-size:clamp(170px,44vw,340px);line-height:.74;letter-spacing:-.04em;padding-right:.1em;color:var(--wine);flex-shrink:0}
+.bignum .side{flex-shrink:0}
+.bignum .side{writing-mode:vertical-rl;transform:rotate(180deg);font-size:12px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:14px}
+.bignum .side::before,.bignum .side::after{content:"";width:1px;height:44px;background:var(--wine);opacity:.5}
+.date .day{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-style:italic;font-weight:300;font-size:clamp(44px,8vw,76px);line-height:1;letter-spacing:-.02em}
+.date .month{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-weight:500;font-size:clamp(30px,5vw,44px);line-height:1.1;margin-top:4px}
+.place{margin-top:28px;padding-top:24px;border-top:1px solid rgba(42,9,16,.25);display:grid;gap:4px}
+.place .venue{font-weight:700;letter-spacing:.3em;font-size:14px;text-transform:uppercase;color:var(--wine);margin-bottom:8px}
+.place p{font-size:18px}
+.place a{margin-top:14px;font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;justify-self:start;padding-bottom:2px}
+.place a:hover{color:var(--wine)}
+
+/* Included */
+.chapters{max-width:1240px;margin:0 auto;padding:88px var(--gutter) 40px}
+.chapters>h2{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-weight:400;font-size:clamp(36px,7vw,68px);line-height:1.05;letter-spacing:-.02em;max-width:14ch;margin:14px 0 56px;text-wrap:balance}
+.chapters>h2 em{color:var(--champagne);font-weight:300}
+.chapter{display:grid;gap:22px;margin-bottom:64px}
+.chapter figure{margin:0;overflow:hidden;background:var(--burgundy)}
+.chapter img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.chapter:hover img{transform:scale(1.03)}
+.chapter .no{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 40,"WONK" 1;font-style:italic;font-weight:300;font-size:22px;color:var(--champagne);margin-bottom:6px}
+.chapter h3{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 40,"WONK" 1;font-weight:500;font-size:clamp(30px,5vw,46px);line-height:1.08;letter-spacing:-.015em;margin-bottom:12px}
+.chapter p{color:var(--ivory-soft);max-width:38ch}
+.chapter .tag{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--champagne)}
+.chapter .tag svg{width:12px;height:12px;stroke:var(--champagne);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.c-food figure{aspect-ratio:5/4}
+.c-wine figure{aspect-ratio:1/1}
+.c-music figure{aspect-ratio:7/6}
+
+/* Peter */
+.peter{background:var(--burgundy)}
+.peter-inner{max-width:1240px;margin:0 auto;padding:80px var(--gutter);display:grid;gap:36px;align-items:center}
+.peter figure{margin:0;overflow:hidden}
+.peter img{width:100%;height:auto}
+.peter h2{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-weight:400;font-size:clamp(36px,6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 20px}
+.peter h2 em{color:var(--champagne);font-weight:300}
+.peter p{color:var(--ivory-soft);max-width:46ch}
+.peter p+p{margin-top:14px}
+.peter .link{display:inline-block;margin-top:22px;color:var(--ivory);font-weight:600;font-size:14px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--champagne);padding-bottom:2px}
+.peter .link:hover{color:var(--champagne)}
+
+/* Final call */
+.final{text-align:center;padding:96px var(--gutter) 120px}
+.final .big{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 100,"WONK" 1;font-weight:800;font-size:clamp(120px,34vw,300px);line-height:.8;letter-spacing:-.05em;color:var(--ivory)}
+.final .big span{color:var(--champagne);font-weight:500;font-size:.4em;vertical-align:top;position:relative;top:.05em;margin-right:.04em;letter-spacing:0}
+.final p.lead{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-style:italic;font-weight:300;font-size:clamp(22px,4vw,34px);color:var(--champagne);margin:26px auto 34px;max-width:22ch;line-height:1.2;text-wrap:balance}
+.final .btn{min-width:min(100%,360px)}
+.fine{max-width:52ch;margin:28px auto 0;font-size:12.5px;line-height:1.6;color:var(--ivory-soft)}
+footer{border-top:1px solid rgba(216,188,132,.25);padding:26px var(--gutter) 30px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory-soft)}
+footer a{text-decoration:none;border-bottom:1px solid rgba(216,188,132,.4)}
+
+/* Persistent ticket bar (phones) */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px var(--gutter) calc(10px + env(safe-area-inset-bottom));background:rgba(42,9,16,.94);border-top:1px solid rgba(216,188,132,.4);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.sticky.hide{transform:translateY(110%)}
+.sticky .tx{line-height:1.2}
+.sticky .tx b{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 100;font-size:30px;font-weight:800;letter-spacing:-.03em;display:block}
+.sticky .tx span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory-soft)}
+.sticky .btn{min-height:48px;padding:0 16px;font-size:12.5px;letter-spacing:.1em;white-space:nowrap;flex:1;max-width:230px}
+body{padding-bottom:0}
+
+/* Tablet and up */
+@media (min-width:760px){
+  .hero-inner{padding-top:26px;padding-bottom:72px}
+  .hero h1{font-size:clamp(38px,4vw,58px)}
+  .price{font-size:clamp(200px,21vw,290px)}
+  .incl{max-width:640px}
+  .incl strong{font-size:15px}
+  .cta-row{max-width:640px}
+  .cta-row .btn{width:auto;justify-self:start;padding:0 40px}
+  .cta-note{text-align:left}
+  .date-inner{grid-template-columns:1.1fr .9fr;gap:72px}
+  .chapter{grid-template-columns:repeat(12,1fr);gap:0 28px;align-items:center;margin-bottom:96px}
+  .c-food figure{grid-column:1/8}
+  .c-food .tx{grid-column:9/13}
+  .c-wine figure{grid-column:7/12;grid-row:1}
+  .c-wine .tx{grid-column:2/6;grid-row:1}
+  .c-music figure{grid-column:1/7}
+  .c-music .tx{grid-column:8/13}
+  .sticky{display:none}
+}
+@media (min-width:980px){
+  .hero-bg{display:none}
+  .hero-inner{grid-template-columns:1.2fr .8fr;column-gap:64px;align-items:start}
+  .hero-inner>.topline{grid-column:1/-1}
+  .hero-main{display:grid;gap:30px}
+  .hero-art{display:block;position:relative;margin-top:8px}
+  .arch{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:4/5.3;background:var(--burgundy);border:1px solid rgba(216,188,132,.5);padding:10px}
+  .arch>div{height:100%;border-radius:999px 999px 0 0;overflow:hidden}
+  .arch img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+  .hero-art figcaption{margin-top:14px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--ivory-soft);display:flex;justify-content:space-between}
+}
+@media (max-width:759px){
+  .hero-main{display:grid;gap:22px}
+  body{padding-bottom:78px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-bg" aria-hidden="true"><img src="cv-venue_night.jpg" alt="" width="620" height="624" fetchpriority="high"></div>
+  <div class="hero-inner">
+    <div class="topline"><span>City Vineyard &middot; Tribeca</span><b>Sun &middot; Jan 17</b></div>
+
+    <div class="hero-main">
+      <h1 class="display"><span class="l1">A New York night out.</span><span class="l2">An un-New York price.</span></h1>
+
+      <div class="offer" aria-label="All for just ten dollars">
+        <span class="eyebrow">All for just</span>
+        <p class="price" aria-hidden="true"><span class="cur">$</span>10</p>
+      </div>
+
+      <ul class="incl" aria-label="Included in the $10 ticket">
+        <li>
+          <span class="medal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg></span>
+          <strong>An evening of live music</strong>
+          <small><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included</small>
+        </li>
+        <li>
+          <span class="medal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 3h10c0 5.2-1.6 8.6-5 8.6S7 8.2 7 3z"/><path d="M12 11.6V20M8.5 20.5h7"/></svg></span>
+          <strong>A glass of wine</strong>
+          <small><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included</small>
+        </li>
+        <li>
+          <span class="medal" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15" rx="9" ry="3.4"/><path d="M5.5 14.2C6 9.6 8.6 7 12 7s6 2.6 6.5 7.2"/><path d="M12 5.2V7"/></svg></span>
+          <strong>An appetizer</strong>
+          <small><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included</small>
+        </li>
+      </ul>
+
+      <div class="cta-row">
+        <a class="btn" id="hero-cta" href="https://www.citywinery.com/" data-ticket-link>Get your $10 ticket
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        <p class="cta-note">An Evening with Peter Kleinhans &middot; Sunday, January 17, 2027</p>
+      </div>
+    </div>
+
+    <figure class="hero-art">
+      <div class="arch"><div><img src="cv-venue_night.jpg" alt="City Vineyard at night, lit with string lights on the Hudson River waterfront" width="620" height="624"></div></div>
+      <figcaption><span>City Vineyard</span><span>233 West Street</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="date" aria-labelledby="when">
+  <div class="date-inner">
+    <div>
+      <p class="eyebrow" id="when">Save the date</p>
+      <div class="bignum" style="margin-top:22px">
+        <span class="n" aria-hidden="true">17</span>
+        <span class="side" aria-hidden="true">Sunday &middot; January &middot; 2027</span>
+      </div>
+    </div>
+    <div>
+      <p class="day">Sunday</p>
+      <p class="month">January 17, 2027</p>
+      <div class="place">
+        <p class="venue">City Vineyard</p>
+        <p>233 West Street</p>
+        <p>Tribeca, New York, NY 10013</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=233+West+Street+New+York+NY+10013">Get directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <section class="chapters" aria-labelledby="inc-h">
+    <p class="eyebrow">Your ticket</p>
+    <h2 id="inc-h">Three things, <em>one ticket.</em></h2>
+
+    <article class="chapter c-food">
+      <figure><img src="cv-food.jpg" alt="Shared plates on a wooden table: nachos with chili and seaweed, a smoked salmon flatbread, fries and a glass of red wine" width="1326" height="1064"></figure>
+      <div class="tx">
+        <p class="no">03</p>
+        <h3>An appetizer</h3>
+        <p>Something from the kitchen to start the night, included with your ticket.</p>
+        <span class="tag"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included in the $10</span>
+      </div>
+    </article>
+
+    <article class="chapter c-wine">
+      <figure><img src="cv-terrace.jpg" alt="Guests talking on the City Vineyard terrace with drinks on rattan tables and the river behind them" width="622" height="624"></figure>
+      <div class="tx">
+        <p class="no">02</p>
+        <h3>A glass of wine</h3>
+        <p>Poured at City Vineyard and included with your ticket. Settle in; the room is meant for lingering.</p>
+        <span class="tag"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included in the $10</span>
+      </div>
+    </article>
+
+    <article class="chapter c-music">
+      <figure><img src="cv-peter.jpg" alt="Peter Kleinhans adjusting a microphone on stage" width="1400" height="1232"></figure>
+      <div class="tx">
+        <p class="no">01</p>
+        <h3>An evening of live music</h3>
+        <p>Original songs and the stories behind them, from singer-songwriter Peter Kleinhans, in an intimate Tribeca room.</p>
+        <span class="tag"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 6.5l2.6 2.6L10 3.4"/></svg>Included in the $10</span>
+      </div>
+    </article>
+  </section>
+
+  <section class="peter" aria-labelledby="peter-h">
+    <div class="peter-inner">
+      <div style="max-width:62ch">
+        <p class="eyebrow">An Evening with</p>
+        <h2 id="peter-h">Peter <em>Kleinhans</em></h2>
+        <p>Peter writes story songs: folk, pop and rock with warm vocals and a narrator&rsquo;s eye, in the tradition of Harry Chapin. He performs regularly in New York, at The Bitter End and City Winery among other rooms.</p>
+        <p>Before the guitar, he spent fifty years in harness racing, calling races from small-town tracks across the country. The songs still sound like someone who has watched a lot of people, and likes them.</p>
+        <a class="link" href="https://peterkleinhans.com">peterkleinhans.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="tickets" aria-labelledby="final-h">
+    <h2 class="big" id="final-h"><span>$</span>10</h2>
+    <p class="lead">Live music, a glass of wine and an appetizer.</p>
+    <a class="btn" id="final-cta" href="https://www.citywinery.com/" data-ticket-link>Get your $10 ticket
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    <p class="fine">Each ticket includes admission, one glass of wine and one appetizer. Guests must be 21 or older to receive wine. Tickets are sold through City Winery.</p>
+  </section>
+</main>
+
+<footer>
+  <span>Sunday, January 17, 2027 &middot; 233 West Street, Tribeca</span>
+  <a href="https://peterkleinhans.com">Peter Kleinhans</a>
+</footer>
+
+<div class="sticky" id="sticky" role="region" aria-label="Ticket offer">
+  <div class="tx"><b>$10</b><span>Music &middot; wine &middot; appetizer</span></div>
+  <a class="btn" href="https://www.citywinery.com/" data-ticket-link>Get your ticket</a>
+</div>
+
+<script>
+(function(){
+  var bar=document.getElementById('sticky');
+  var watch=[document.getElementById('hero-cta'),document.getElementById('final-cta')];
+  var visible=[true,false];
+  function update(){ bar.classList.toggle('hide',visible[0]||visible[1]); }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ visible[watch.indexOf(e.target)]=e.isIntersecting; });
+      update();
+    },{threshold:0.6});
+    watch.forEach(function(el){ if(el) io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
