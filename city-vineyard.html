@@ -83,6 +83,7 @@ h1,h2,h3,p{margin:0}
 .date{background:var(--ivory);color:var(--oxblood);position:relative;overflow:hidden}
 .date-inner{max-width:1240px;margin:0 auto;padding:72px var(--gutter);display:grid;gap:36px;align-items:center}
 .date .eyebrow{color:var(--wine)}
+.date .mo{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1;font-weight:800;font-size:clamp(64px,17vw,150px);line-height:.9;letter-spacing:-.03em;color:var(--wine);margin:14px 0 0}
 .bignum{display:flex;align-items:center;gap:34px}
 .bignum .n{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 60,"WONK" 1;font-weight:800;font-size:clamp(170px,44vw,340px);line-height:.74;letter-spacing:-.04em;padding-right:.1em;color:var(--wine);flex-shrink:0}
 .bignum .side{flex-shrink:0}
@@ -235,9 +236,10 @@ body{padding-bottom:0}
   <div class="date-inner">
     <div>
       <p class="eyebrow" id="when">Save the date</p>
-      <div class="bignum" style="margin-top:22px">
+      <p class="mo" aria-hidden="true">January</p>
+      <div class="bignum" style="margin-top:10px">
         <span class="n" aria-hidden="true">17</span>
-        <span class="side" aria-hidden="true">Sunday &middot; January &middot; 2027</span>
+        <span class="side" aria-hidden="true">Sunday &middot; 2027</span>
       </div>
     </div>
     <div>
