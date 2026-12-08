@@ -132,6 +132,8 @@ h1,h2,h3,p{margin:0}
 .final .big span{color:var(--champagne);font-weight:500;font-size:.4em;vertical-align:top;position:relative;top:.05em;margin-right:.04em;letter-spacing:0}
 .final p.lead{font-family:var(--display);font-variation-settings:"opsz" 144,"SOFT" 30,"WONK" 1;font-style:italic;font-weight:300;font-size:clamp(22px,4vw,34px);color:var(--champagne);margin:26px auto 34px;max-width:22ch;line-height:1.2;text-wrap:balance}
 .final .btn{min-width:min(100%,360px)}
+.code-note{margin-top:16px;font-size:14px;letter-spacing:.06em;color:var(--champagne)}
+.code-note b,.cta-note b{color:var(--ivory);letter-spacing:.14em}
 .fine{max-width:52ch;margin:28px auto 0;font-size:12.5px;line-height:1.6;color:var(--ivory-soft)}
 footer{border-top:1px solid rgba(216,188,132,.25);padding:26px var(--gutter) 30px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ivory-soft)}
 footer a{text-decoration:none;border-bottom:1px solid rgba(216,188,132,.4)}
@@ -226,18 +228,19 @@ body{padding-bottom:0}
   .final .big{font-size:min(34vw,24svh,300px)}
 }
 @media (max-width:759px) and (max-height:700px){
-  .hero-inner{padding-top:calc(env(safe-area-inset-top) + 22px);gap:10px}
+  .hero-inner{padding-top:calc(env(safe-area-inset-top) + 18px);gap:8px}
   .hero-main{gap:10px}
   .hero h1{font-size:clamp(28px,8vw,34px)}
   .incl li{padding:8px 4px 7px;gap:5px}
   .medal{width:38px;height:38px}.medal svg{width:20px;height:20px}
   .incl small{display:none}
-  .cta-row .btn{min-height:50px}
-  .cta-note{display:none}
+  .cta-row{gap:6px}
+  .cta-row .btn{min-height:48px}
+  .cta-note{font-size:12px;line-height:1.2}
   .date .mo{font-size:min(16vw,9svh)}
   .bignum .n{font-size:min(34vw,16svh)}
   .bignum .side{display:none}
-  .price{font-size:min(44vw,19svh,200px)}
+  .price{font-size:min(44vw,18svh,200px)}
   .hero h1{font-size:clamp(26px,7.4vw,32px)}
   .date .day{font-size:30px}
   .date .month{font-size:22px}
@@ -296,9 +299,9 @@ body{padding-bottom:0}
       </ul>
 
       <div class="cta-row">
-        <a class="btn" id="hero-cta" href="https://www.citywinery.com/" data-ticket-link>Get your $10 ticket
+        <a class="btn" id="hero-cta" href="https://tickets.citywinery.com/event/6b17395e7c211b7e35d7a103/6b17395e7c211b7e35d7a10c" data-ticket-link>Get your $10 ticket
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-        <p class="cta-note">An Evening with Peter Kleinhans &middot; Sunday, January 17, 2027</p>
+        <p class="cta-note">Use code <b>CV10</b> at checkout</p>
       </div>
     </div>
 
@@ -383,8 +386,9 @@ body{padding-bottom:0}
   <section class="final" id="tickets" data-slide="7" aria-labelledby="final-h">
     <h2 class="big" id="final-h"><span>$</span>10</h2>
     <p class="lead">Live music, a glass of wine and an appetizer.</p>
-    <a class="btn" id="final-cta" href="https://www.citywinery.com/" data-ticket-link>Get your $10 ticket
+    <a class="btn" id="final-cta" href="https://tickets.citywinery.com/event/6b17395e7c211b7e35d7a103/6b17395e7c211b7e35d7a10c" data-ticket-link>Get your $10 ticket
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    <p class="code-note">Use code <b>CV10</b> at checkout</p>
     <p class="fine">Each ticket includes admission, one glass of wine and one appetizer. Guests must be 21 or older to receive wine. Tickets are sold through City Winery.</p>
   </section>
 </main>
@@ -398,7 +402,7 @@ body{padding-bottom:0}
 
 <div class="sticky" id="sticky" role="region" aria-label="Ticket offer">
   <div class="tx"><b>$10</b><span>Music &middot; wine &middot; appetizer</span></div>
-  <a class="btn" href="https://www.citywinery.com/" data-ticket-link>Get your ticket</a>
+  <a class="btn" href="https://tickets.citywinery.com/event/6b17395e7c211b7e35d7a103/6b17395e7c211b7e35d7a10c" data-ticket-link>Get your ticket</a>
 </div>
 
 <nav class="dots" id="dots" aria-label="Page navigation"></nav>
