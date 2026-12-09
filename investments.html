@@ -352,6 +352,52 @@
             footer { flex-direction: column; gap: 1rem; padding: 2rem 1.5rem; text-align: center; }
         }
     
+
+        /* December 8 time capsule */
+        .capsule { margin-bottom: 4rem; }
+        .capsule-head { margin-bottom: 2rem; }
+        .capsule-tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+        .capsule-title { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.05; margin-bottom: 1rem; }
+        .capsule-sub { max-width: 640px; font-size: 0.95rem; line-height: 1.75; color: #444; }
+        .scorecard-wrap { overflow-x: auto; border: 1px solid var(--gray-border); margin-bottom: 1rem; }
+        .scorecard { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 560px; }
+        .scorecard th { text-align: left; font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray-mid); font-weight: 600; padding: 0.85rem 1rem; background: var(--gray-light); border-bottom: 1px solid var(--gray-border); }
+        .scorecard td { padding: 0.8rem 1rem; border-bottom: 1px solid var(--gray-border); }
+        .scorecard tr:last-child td { border-bottom: none; }
+        .scorecard td.t { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.03em; }
+        .pl-up { color: #1a7a3a; font-weight: 600; }
+        .pl-down { color: #7a1a1a; font-weight: 600; }
+        .pl-flat { color: var(--gray-mid); font-weight: 600; }
+        .meta-item span.pl-up { color: #1a7a3a; font-weight: 600; }
+        .meta-item span.pl-down { color: #7a1a1a; font-weight: 600; }
+        .meta-item span.pl-flat { color: var(--gray-mid); font-weight: 600; }
+        .cap-foot { max-width: 760px; font-size: 0.75rem; line-height: 1.7; color: var(--gray-mid); margin-bottom: 2.5rem; }
+        .foot-mark { color: var(--accent); font-weight: 600; margin-left: 2px; }
+        .sub-heading { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; letter-spacing: 0.1em; text-transform: uppercase; margin: 0 0 1.5rem; padding-bottom: 0.8rem; border-bottom: 1px solid var(--gray-border); }
+        .capsule .cards-grid { margin-bottom: 3rem; }
+        .badges { display: flex; gap: 0.4rem; flex-wrap: wrap; justify-content: flex-end; }
+        .status-chip { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.3rem 0.65rem; border-radius: 2px; white-space: nowrap; }
+        .st-new { background: var(--accent); color: var(--white); }
+        .st-closed { background: #1a7a3a; color: var(--white); }
+        .st-hold { background: var(--gray-light); color: var(--gray-mid); border: 1px solid var(--gray-border); }
+        .st-trim { background: #fff4e0; color: #8a5a00; }
+        .archive { margin-bottom: 3rem; border: 1px solid var(--gray-border); }
+        .archive > summary { cursor: pointer; padding: 1.25rem 1.5rem; font-size: 0.85rem; letter-spacing: 0.04em; list-style: none; background: var(--gray-light); }
+        .archive > summary::-webkit-details-marker { display: none; }
+        .archive > summary::before { content: '+'; display: inline-block; width: 1.2rem; font-weight: 600; color: var(--accent); }
+        .archive[open] > summary::before { content: '\2212'; }
+        .archive-label { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-right: 0.6rem; }
+        .archive > .section-heading, .archive > .cards-grid { margin-left: 1.5rem; margin-right: 1.5rem; }
+        .archive > .section-heading { margin-top: 2rem; }
+        @media (max-width: 768px) {
+            .capsule-title { font-size: 1.9rem; }
+            .scorecard { min-width: 0; font-size: 0.8rem; }
+            .scorecard th, .scorecard td { padding: 0.65rem 0.5rem; }
+            .scorecard td.t { font-size: 1rem; }
+            .scorecard th:nth-child(6), .scorecard td:nth-child(6) { display: none; }
+            .archive > .section-heading, .archive > .cards-grid { margin-left: 1rem; margin-right: 1rem; }
+        }
+
         .nav-badge {
             display: inline-flex;
             align-items: center;
@@ -391,11 +437,224 @@
             I've spent a career reading situations — races, rooms, records. Markets are no different. 
             These are my current positions, the thinking behind them, and where I see them going.
         </p>
-        <p class="meta-line">Last updated: April 15, 2026 &nbsp;·&nbsp; Energy Sector</p>
+        <p class="meta-line">Last updated: December 8, 2026 &nbsp;·&nbsp; Energy, Metals &amp; Airlines</p>
     </div>
 
     <div class="investments-section">
 
+
+        <section class="capsule" id="update-dec-8-2026" aria-labelledby="cap-h">
+            <div class="capsule-head">
+                <p class="capsule-tag">Time Capsule</p>
+                <h2 class="capsule-title" id="cap-h">December 8, 2026 Update</h2>
+                <p class="capsule-sub">Prices are frozen at the December 8 close, so we can look back and see how each call played out. Latest update first; the April 15 original is saved below.</p>
+            </div>
+
+            <div class="scorecard-wrap">
+                <table class="scorecard">
+                    <thead><tr><th>Position</th><th>Side</th><th>Entry</th><th>Dec 8</th><th>Result</th><th>Status</th></tr></thead>
+                    <tbody><tr><td class="t">AAL</td><td>Short</td><td>$14.00</td><td>$11.54</td><td class="pl-up">+17.6%</td><td><span class="status-chip st-new">New</span></td></tr><tr><td class="t">PSLV</td><td>Long</td><td>$14.74</td><td>$14.74</td><td class="pl-flat">New</td><td><span class="status-chip st-new">New</span></td></tr><tr><td class="t">Crude (Apr &rsquo;27)</td><td>Long</td><td>$75.00</td><td>$75.00</td><td class="pl-flat">New</td><td><span class="status-chip st-new">New</span></td></tr><tr><td class="t">Crude (Dec)</td><td>Long</td><td>$71.46</td><td>$83.00</td><td class="pl-up">+16.1%</td><td><span class="status-chip st-closed">Closed</span></td></tr><tr><td class="t">EWY</td><td>Short</td><td>$138.73</td><td>$146.53</td><td class="pl-down">−5.6%</td><td><span class="status-chip st-hold">Holding</span></td></tr><tr><td class="t">EWA</td><td>Short</td><td>$29.86</td><td>$28.55*</td><td class="pl-up">+4.4%</td><td><span class="status-chip st-hold">Holding</span></td></tr><tr><td class="t">CCJ</td><td>Long</td><td>$86.00</td><td>$65.38</td><td class="pl-down">−24.0%</td><td><span class="status-chip st-hold">Holding</span></td></tr><tr><td class="t">LEU</td><td>Long</td><td>$120.00</td><td>$76.99</td><td class="pl-down">−35.8%</td><td><span class="status-chip st-trim">Selling half</span></td></tr><tr><td class="t">OKLO</td><td>Long</td><td>$20.00</td><td>$19.08</td><td class="pl-down">−4.6%</td><td><span class="status-chip st-hold">Holding</span></td></tr></tbody>
+                </table>
+            </div>
+            <p class="cap-foot">Result is the move since entry in our favor (+) or against us (&minus;); a short gains when the price falls. Crude Dec futures show the sale price instead of the Dec 8 close. <span class="foot-mark">*</span> EWA shows the Dec 7 NAV; the Dec 8 close was not available when this update was published.</p>
+
+        <h3 class="sub-heading">New This Update</h3>
+        <div class="cards-grid">
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">AAL<br><small style="font-size:1rem;color:var(--gray-mid);">American Airlines</small></div>
+                    <div class="badges"><span class="position-badge badge-short">Short</span><span class="status-chip st-new">New</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$14.00</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$11.54</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-up">+17.6%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>June 2026</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (AAL)</div>
+                        <div class="live-value" id="price-cap-AAL">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-AAL">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Short American Airlines, entered in June 2026 at $14. Now trading around $11.54.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">PSLV<br><small style="font-size:1rem;color:var(--gray-mid);">Silver ETF</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-new">New</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$14.74</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$14.74</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-flat">New</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Dec 8, 2026</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (PSLV)</div>
+                        <div class="live-value" id="price-cap-PSLV">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-PSLV">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Silver has been crushed this year on liquidity issues, but now is a great time to get in.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">Crude Oil<br><small style="font-size:1rem;color:var(--gray-mid);">April 2027 Futures</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-new">New</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$75.00 / bbl</span></div>
+                    <div class="meta-item"><label>Entry (Dec 8)</label><span>$75.00 / bbl</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-flat">New</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Dec 8, 2026</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label">Futures Price</div>
+                        <div class="live-value" style="font-size:0.85rem; color:#666;">Check CNBC &middot; ticker <strong style="color:#0a0a0a;">/CLJ27</strong></div>
+                    </div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Opened a new crude position in April 2027 futures, currently at $75. Crude is around $82 today.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Closed</h3>
+        <div class="cards-grid">
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">Crude Oil<br><small style="font-size:1rem;color:var(--gray-mid);">Dec Futures</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-closed">Closed</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$71.46 / bbl</span></div>
+                    <div class="meta-item"><label>Exit Price</label><span>$83.00 / bbl</span></div>
+                    <div class="meta-item"><label>Result</label><span class="pl-up">+16.1%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Apr 10, 2026</span></div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Sold at $83. Crude is around $82 today.</p>
+            </div>
+        </div>
+
+        <h3 class="sub-heading">Still On</h3>
+        <div class="cards-grid">
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">EWY<br><small style="font-size:1rem;color:var(--gray-mid);">Korea ETF</small></div>
+                    <div class="badges"><span class="position-badge badge-short">Short</span><span class="status-chip st-hold">Holding</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$138.73</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$146.53</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-down">−5.6%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Apr 10, 2026</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (EWY)</div>
+                        <div class="live-value" id="price-cap-EWY">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-EWY">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">The mania ran way up and has come back down, but not yet down to our entry point. Holding a bit longer.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">EWA<br><small style="font-size:1rem;color:var(--gray-mid);">Australia ETF</small></div>
+                    <div class="badges"><span class="position-badge badge-short">Short</span><span class="status-chip st-hold">Holding</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$29.86</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$28.55<span class="foot-mark">*</span></span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-up">+4.4%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>~Mar 2026</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (EWA)</div>
+                        <div class="live-value" id="price-cap-EWA">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-EWA">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Made a little money on the short. Slightly ahead, holding a little longer.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">CCJ<br><small style="font-size:1rem;color:var(--gray-mid);">Cameco Corp</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-hold">Holding</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$86.00</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$65.38</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-down">−24.0%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Spring 2025</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (CCJ)</div>
+                        <div class="live-value" id="price-cap-CCJ">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-CCJ">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">It has been bad. Continuing to hold.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">LEU<br><small style="font-size:1rem;color:var(--gray-mid);">Centrus Energy</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-trim">Selling half</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$120.00</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$76.99</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-down">−35.8%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Spring 2025</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (LEU)</div>
+                        <div class="live-value" id="price-cap-LEU">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-LEU">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">Selling half the position, given the climate against data centers.</p>
+            </div>
+            <div class="card cap-card">
+                <div class="card-header">
+                    <div class="ticker">OKLO<br><small style="font-size:1rem;color:var(--gray-mid);">Oklo Inc.</small></div>
+                    <div class="badges"><span class="position-badge badge-long">Long</span><span class="status-chip st-hold">Holding</span></div>
+                </div>
+                <div class="card-meta">
+                    <div class="meta-item"><label>Entry Price</label><span>$20.00</span></div>
+                    <div class="meta-item"><label>Dec 8 Close</label><span>$19.08</span></div>
+                    <div class="meta-item"><label>Since Entry</label><span class="pl-down">−4.6%</span></div>
+                    <div class="meta-item"><label>Entry Date</label><span>Jan 2025</span></div>
+                </div>
+                <div class="live-price-row">
+                    <div>
+                        <div class="live-label"><span class="live-dot"></span>Live Price (OKLO)</div>
+                        <div class="live-value" id="price-cap-OKLO">Loading...</div>
+                    </div>
+                    <div class="live-change" id="change-cap-OKLO">&mdash;</div>
+                </div>
+                <p class="card-thesis-label">Dec 8 Update</p>
+                <p class="card-thesis">A flier that we are just holding onto at a small level.</p>
+            </div>
+        </div>
+
+        </section>
+
+        <details class="archive">
+            <summary><span class="archive-label">Saved update</span> April 15, 2026 &middot; Energy &middot; original positions and theses</summary>
         <h2 class="section-heading">Energy</h2>
 
         <div class="cards-grid">
@@ -622,12 +881,12 @@
             </div>
 
         </div>
+        </details>
 
         <div class="disclaimer">
             All positions reflect personal research and conviction. Nothing here constitutes financial advice. 
             Do your own work before making any investment decision.
         </div>
-        <p class="coming-soon-note">New position coming this week.</p>
 
         <div class="newsletter-cta">
             <h2>Stay in the Loop</h2>
@@ -650,11 +909,13 @@
         const FINNHUB_KEY = 'd7pk9a9r01qlb0aaa46gd7pk9a9r01qlb0aaa470';
 
         const positions = [
-            { sym: 'EWY',  id: 'EWY',  source: 'finnhub' },
-            { sym: 'EWA',  id: 'EWA',  source: 'finnhub' },
-            { sym: 'CCJ',  id: 'CCJ',  source: 'finnhub' },
-            { sym: 'LEU',  id: 'LEU',  source: 'finnhub' },
-            { sym: 'OKLO', id: 'OKLO', source: 'finnhub' },
+            { sym: 'EWY',  ids: ['EWY',  'cap-EWY']  },
+            { sym: 'EWA',  ids: ['EWA',  'cap-EWA']  },
+            { sym: 'CCJ',  ids: ['CCJ',  'cap-CCJ']  },
+            { sym: 'LEU',  ids: ['LEU',  'cap-LEU']  },
+            { sym: 'OKLO', ids: ['OKLO', 'cap-OKLO'] },
+            { sym: 'AAL',  ids: ['cap-AAL']  },
+            { sym: 'PSLV', ids: ['cap-PSLV'] },
         ];
 
         async function fetchFinnhub(symbol) {
@@ -680,26 +941,22 @@
 
         async function loadPrices() {
             for (const pos of positions) {
-                const priceEl = document.getElementById('price-' + pos.id);
-                const changeEl = document.getElementById('change-' + pos.id);
-                try {
-                    let result;
-                    if (pos.source === 'finnhub') {
-                        result = await fetchFinnhub(pos.sym);
-                    } else {
-                        result = await fetchYahooViaProxy(pos.sym);
-                    }
-                    if (result && priceEl) {
+                let result = null;
+                try { result = await fetchFinnhub(pos.sym); } catch(e) { result = null; }
+                for (const id of pos.ids) {
+                    const priceEl = document.getElementById('price-' + id);
+                    const changeEl = document.getElementById('change-' + id);
+                    if (!priceEl || !changeEl) continue;
+                    if (result) {
                         priceEl.textContent = '$' + result.price.toFixed(2);
                         const sign = result.change >= 0 ? '+' : '';
                         changeEl.textContent = `${sign}${result.change.toFixed(2)} (${sign}${result.changePct.toFixed(2)}%)`;
                         changeEl.classList.remove('up', 'down');
                         changeEl.classList.add(result.change >= 0 ? 'up' : 'down');
                     } else {
-                        if (priceEl) { priceEl.textContent = 'Unavailable'; changeEl.textContent = '—'; }
+                        priceEl.textContent = 'Unavailable';
+                        changeEl.textContent = '\u2014';
                     }
-                } catch(e) {
-                    if (priceEl) { priceEl.textContent = 'Unavailable'; changeEl.textContent = '—'; }
                 }
             }
         }
