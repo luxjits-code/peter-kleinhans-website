@@ -281,6 +281,45 @@
             vertical-align: middle;
             line-height: 1;
         }
+
+        .live-callout {
+            max-width: 720px;
+            margin: 1rem auto 0;
+            padding: 2.5rem 2rem;
+            text-align: center;
+            border-top: 1px solid #e5e5e5;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        .live-callout .eyebrow {
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 0.75rem;
+        }
+        .live-callout h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 400;
+            font-size: 2.2rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.5rem;
+        }
+        .live-callout p.sub {
+            color: var(--gray-mid);
+            margin-bottom: 1.5rem;
+        }
+        .live-callout a {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--black);
+            font-size: 0.85rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.9rem 1.8rem;
+            border: 2px solid var(--black);
+            transition: all 0.3s ease;
+        }
+        .live-callout a:hover { background: var(--black); color: var(--white); }
     </style>
 </head>
 <body>
@@ -381,6 +420,13 @@
                 <div class="dot" onclick="scrollToAlbum(2)"></div>
                 <div class="dot" onclick="scrollToAlbum(3)"></div>
             </div>
+        </div>
+
+        <div class="live-callout">
+            <p class="eyebrow">Live</p>
+            <h2>Straight from the room.</h2>
+            <p class="sub">Live recordings from the band, right here.</p>
+            <a href="live.html">Watch the live shows &rarr;</a>
         </div>
 
         </div>
