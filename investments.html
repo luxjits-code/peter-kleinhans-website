@@ -354,11 +354,7 @@
     
 
         /* December 8 time capsule */
-        .capsule { margin-bottom: 4rem; }
-        .capsule-head { margin-bottom: 2rem; }
-        .capsule-tag { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
-        .capsule-title { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.05; margin-bottom: 1rem; }
-        .capsule-sub { max-width: 640px; font-size: 0.95rem; line-height: 1.75; color: #444; }
+        .capsule-sub { max-width: 640px; font-size: 0.95rem; line-height: 1.75; color: #444; margin-bottom: 2rem; }
         .scorecard-wrap { overflow-x: auto; border: 1px solid var(--gray-border); margin-bottom: 1rem; }
         .scorecard { width: 100%; border-collapse: collapse; font-size: 0.88rem; min-width: 560px; }
         .scorecard th { text-align: left; font-size: 0.6rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gray-mid); font-weight: 600; padding: 0.85rem 1rem; background: var(--gray-light); border-bottom: 1px solid var(--gray-border); }
@@ -381,21 +377,25 @@
         .st-closed { background: #1a7a3a; color: var(--white); }
         .st-hold { background: var(--gray-light); color: var(--gray-mid); border: 1px solid var(--gray-border); }
         .st-trim { background: #fff4e0; color: #8a5a00; }
-        .archive { margin-bottom: 3rem; border: 1px solid var(--gray-border); }
-        .archive > summary { cursor: pointer; padding: 1.25rem 1.5rem; font-size: 0.85rem; letter-spacing: 0.04em; list-style: none; background: var(--gray-light); }
-        .archive > summary::-webkit-details-marker { display: none; }
-        .archive > summary::before { content: '+'; display: inline-block; width: 1.2rem; font-weight: 600; color: var(--accent); }
-        .archive[open] > summary::before { content: '\2212'; }
-        .archive-label { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-right: 0.6rem; }
-        .archive > .section-heading, .archive > .cards-grid { margin-left: 1.5rem; margin-right: 1.5rem; }
-        .archive > .section-heading { margin-top: 2rem; }
+        .update { margin-bottom: 1.5rem; border: 1px solid var(--gray-border); }
+        .update > summary { cursor: pointer; list-style: none; padding: 1.5rem 3.5rem 1.5rem 2rem; position: relative; display: grid; gap: 0.35rem; background: var(--gray-light); }
+        .update[open] > summary { border-bottom: 1px solid var(--gray-border); }
+        .update > summary::-webkit-details-marker { display: none; }
+        .update > summary::after { content: '+'; position: absolute; right: 1.75rem; top: 50%; transform: translateY(-50%); font-size: 1.6rem; font-weight: 300; color: var(--accent); }
+        .update[open] > summary::after { content: '\2212'; }
+        .update-label { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+        .update-title { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1.1; }
+        .update-meta { font-size: 0.78rem; color: var(--gray-mid); letter-spacing: 0.04em; }
+        .update-body { padding: 2rem; }
+        .update-body > .section-heading { margin-top: 0; }
         @media (max-width: 768px) {
-            .capsule-title { font-size: 1.9rem; }
+            .update > summary { padding: 1.25rem 3rem 1.25rem 1.25rem; }
+            .update-title { font-size: 1.5rem; }
+            .update-body { padding: 1.25rem; }
             .scorecard { min-width: 0; font-size: 0.8rem; }
             .scorecard th, .scorecard td { padding: 0.65rem 0.5rem; }
             .scorecard td.t { font-size: 1rem; }
             .scorecard th:nth-child(6), .scorecard td:nth-child(6) { display: none; }
-            .archive > .section-heading, .archive > .cards-grid { margin-left: 1rem; margin-right: 1rem; }
         }
 
         .nav-badge {
@@ -443,12 +443,11 @@
     <div class="investments-section">
 
 
-        <section class="capsule" id="update-dec-8-2026" aria-labelledby="cap-h">
-            <div class="capsule-head">
-                <p class="capsule-tag">Time Capsule</p>
-                <h2 class="capsule-title" id="cap-h">December 8, 2026 Update</h2>
-                <p class="capsule-sub">Prices are frozen at the December 8 close, so we can look back and see how each call played out. Latest update first; the April 15 original is saved below.</p>
-            </div>
+        <details class="update" id="update-dec-8-2026" open>
+            <summary><span class="update-label">Latest</span><span class="update-title">December 8, 2026 Update</span><span class="update-meta">9 positions &middot; prices frozen at the Dec 8 close</span></summary>
+            <div class="update-body capsule">
+                <p class="capsule-sub">Prices below are frozen at the December 8 close, so we can look back later and see how each call played out. Live prices sit alongside them.</p>
+            
 
             <div class="scorecard-wrap">
                 <table class="scorecard">
@@ -651,10 +650,12 @@
             </div>
         </div>
 
-        </section>
+            </div>
+        </details>
 
-        <details class="archive">
-            <summary><span class="archive-label">Saved update</span> April 15, 2026 &middot; Energy &middot; original positions and theses</summary>
+        <details class="update" id="update-apr-15-2026">
+            <summary><span class="update-label">Earlier</span><span class="update-title">April 15, 2026 Update</span><span class="update-meta">5 positions &middot; Energy &middot; original theses</span></summary>
+            <div class="update-body">
         <h2 class="section-heading">Energy</h2>
 
         <div class="cards-grid">
@@ -881,6 +882,7 @@
             </div>
 
         </div>
+            </div>
         </details>
 
         <div class="disclaimer">
