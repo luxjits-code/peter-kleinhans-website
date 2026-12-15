@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyone Underestimates the Physical - Peter Kleinhans</title></title>
+    <style>
+        :root {
+            --white: #FAFAFA;
+            --black: #1A1A1A;
+            --gray-mid: #666666;
+            --gray-light: #F5F5F5;
+            --accent: #2563EB;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Muli Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.8;
+            color: var(--black);
+            background: var(--white);
+        }
+
+        .hero-image {
+            width: 100%;
+            max-height: 420px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .back-link {
+            color: var(--gray-mid);
+            text-decoration: none;
+            font-size: 0.95rem;
+            margin-bottom: 3rem;
+            display: inline-block;
+        }
+
+        .back-link:hover {
+            color: var(--accent);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .meta {
+            color: var(--gray-mid);
+            font-size: 0.95rem;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .intro {
+            font-size: 1.15rem;
+            color: var(--gray-mid);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+
+        .content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .conversation-box {
+            background: var(--gray-light);
+            border-left: 3px solid var(--accent);
+            padding: 2rem;
+            margin: 2.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .exchange {
+            margin-bottom: 1.5rem;
+        }
+
+        .exchange:last-child {
+            margin-bottom: 0;
+        }
+
+        .speaker {
+            font-weight: 600;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+        }
+
+        .message {
+            color: var(--black);
+            line-height: 1.7;
+        }
+
+        .message p {
+            margin-bottom: 0.75rem;
+        }
+
+        .message p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pullquote {
+            font-size: 1.35rem;
+            font-style: italic;
+            color: var(--accent);
+            margin: 3rem 0;
+            padding: 2rem 0;
+            border-top: 1px solid var(--gray-light);
+            border-bottom: 1px solid var(--gray-light);
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .inline-figure {
+            margin: 2.5rem 0;
+        }
+
+        .inline-figure img {
+            width: 100%;
+            max-width: 480px;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .inline-figure figcaption {
+            margin-top: 0.6rem;
+            font-size: 0.85rem;
+            color: var(--gray-mid);
+            font-style: italic;
+        }
+
+        .footnote {
+            font-size: 0.9rem;
+            color: var(--gray-mid);
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gray-light);
+        }
+        .message ul { margin: 0.5rem 0 1rem 1.25rem; }
+        .message li { margin-bottom: 0.6rem; }
+    </style>
+</head>
+<body>
+
+    <!-- HERO IMAGE: images/bqe.png -->
+    <img src="images/bqe.png" alt="Traffic on the Brooklyn-Queens Expressway" class="hero-image">
+
+    <div class="container">
+        <a href="conversations-with-claude.html" class="back-link">&larr; Back to Conversations with Claude</a>
+
+        <h1>Everyone Underestimates the Physical</h1>
+
+        <div class="meta">
+            December 2026 &middot; A conversation about Kurzweil, friction, and the BQE
+        </div>
+
+        <div class="intro">
+            I used to roll my eyes at Kurzweil and the Singularity. Then I started talking to machines, and I had to ask whether I'd been wrong.
+        </div>
+
+        <div class="content">
+
+            <div class="conversation-box">
+
+                <div class="exchange">
+                    <div class="speaker">Peter:</div>
+                    <div class="message">I have to say that when I first read about Kurzweil and the Singularity idea, I was very skeptical. But it sure seems like he was pretty accurate. Is that a good interpretation?</div>
+                </div>
+
+                <div class="exchange">
+                    <div class="speaker">AI:</div>
+                    <div class="message">
+                        <p>Partly. Kurzweil was strikingly right about the big picture and often wrong about the specifics.</p>
+                        <p><strong>What he got right:</strong></p>
+                        <ul>
+                            <li><strong>The core engine.</strong> His "law of accelerating returns," the idea that computing power per dollar keeps growing exponentially, has broadly held for decades. Most of his other predictions rest on it.</li>
+                            <li><strong>The AI timeline.</strong> In 1999 and again in 2005, he predicted machines would reach human-level conversation around 2029. Most experts thought that was decades too early. Instead we got there a few years ahead of his date. And the news this week, about AI finding flaws in cryptography and proving long-open math problems, looks a lot like the curve he drew.</li>
+                        </ul>
+                        <p><strong>What he got wrong:</strong></p>
+                        <ul>
+                            <li><strong>Many dated predictions.</strong> His forecasts for 2009 and 2019 included things like most writing being done by speech, widespread self-driving cars, nanobots in medicine and immersive virtual reality as daily life. Most came late or not at all. He scores himself around 86% accurate, but independent reviewers have been far harsher.</li>
+                            <li><strong>Anything physical.</strong> Longevity, nanotechnology and biology have lagged badly. It's the same lesson as the Leopold article: intelligence scales like software, while atoms, bodies and regulation move at their own pace.</li>
+                        </ul>
+                        <p><strong>Still open:</strong> The Singularity itself, which he dates to 2045 and reaffirmed in his 2024 book <em>The Singularity Is Nearer</em>. The prediction he's being proven right about is that the intelligence would arrive. Whether that turns into a runaway transformation of everything else is the part nobody can score yet.</p>
+                        <p>So your instinct is fair as long as you keep the qualifier: he called the direction and the speed of AI better than almost anyone, while overestimating how fast the physical world would follow.</p>
+                    </div>
+                </div>
+
+                <div class="exchange">
+                    <div class="speaker">Peter:</div>
+                    <div class="message">Everyone always underestimates the physical. Probably because it is interpreted by the imagination as annoying friction.</div>
+                </div>
+
+                <div class="exchange">
+                    <div class="speaker">AI:</div>
+                    <div class="message">
+                        <p>I think that's right. When we picture a plan, the mind runs the clean version: the idea, the outcome, done. Friction never shows up in the simulation, so it registers only as a nuisance to wave away, not as the main event. Psychologists call it the planning fallacy. People imagine the best-case path and forget that reality is mostly delays, breakage and things that need fixing.</p>
+                        <p>Software made it worse. A generation of smart people grew up where copying is free and shipping is instant, then assumed the rest of the world works that way. Hence power grids, factories and bodies keep surprising them.</p>
+                        <p>You've lived on the other side of that. A training plan can look perfect on paper until a horse ties up or a tendon heats. And your whole commodities approach, with oil, gold and uranium, is in a sense a bet that the physical world can't be wished away, and that the people who forget that eventually get corrected by the price.</p>
+                    </div>
+                </div>
+
+                <div class="exchange">
+                    <div class="speaker">Peter:</div>
+                    <div class="message">How about the BQE? Let's see AI solve that one frictionlessly.</div>
+                </div>
+
+                <div class="exchange">
+                    <div class="speaker">AI:</div>
+                    <div class="message">
+                        <p>The BQE is the perfect test case. An AI could produce fifty brilliant plans for the triple cantilever by lunch. Then plan one goes to the community board, Brooklyn Heights fights over the Promenade, the federal environmental review takes years, the funding gets reallocated, and a new mayor starts over.</p>
+                        <p>It's the purest example of your point. The BQE's problem was never a shortage of intelligence. Engineers have known what's wrong with it for decades. It's concrete, traffic that can't stop, and a thousand people with standing to say no. Superintelligence would just get stuck in the same traffic.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pullquote">
+                "Superintelligence would just get stuck in the same traffic."
+            </div>
+
+            <!-- INLINE IMAGE: images/kurzweil.png -->
+            <figure class="inline-figure">
+                <img src="images/kurzweil.png" alt="Ray Kurzweil" style="max-width:274px">
+                <figcaption>Ray Kurzweil.</figcaption>
+            </figure>
+
+            <p>The machine can draw the bridge in an afternoon. It's the neighbors, the permits and the concrete that take forty years.</p>
+
+            <div class="footnote">
+                <em>This conversation took place in December 2026. It has been lightly edited for flow, but the substance is unchanged.</em>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
